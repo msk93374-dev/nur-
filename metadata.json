@@ -1,0 +1,6 @@
+{
+  "name": "NUR STORE",
+  "description": "Best for your Home — Electronics retail store and customer shopping platform in Meherpur, P.O. Popra, Malda, West Bengal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
